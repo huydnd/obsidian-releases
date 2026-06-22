@@ -4047,5 +4047,12 @@
     "repo": "playerofgames/obsidian-mia-theme",
     "screenshot": "preview.png",
     "modes": ["dark", "light"]
+  },
+  {
+    "name": "Night Owl",
+    "author": "huydnd",
+    "repo": "huydnd/night-owl-obsidian-theme",
+    "screenshot": "images/screenshot.png",
+    "modes": ["dark"]
   }
 ]
